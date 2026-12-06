@@ -1,0 +1,6 @@
+{
+  "name": "PDF Master",
+  "description": "منصة متقدمة لقراءة وتحرير ملفات PDF وتحويلها بدقة إلى جداول Excel (XLSX) مع دعم OCR للغة العربية والإنجليزية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
